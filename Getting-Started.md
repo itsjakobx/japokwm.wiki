@@ -17,7 +17,12 @@ Copy the contents of /etc/japokwm/layouts to ~/.config/japokwm/layouts you may h
 
 Next go to ~/.config/japokwm/layouts/user1/init.lua. This is the user1 layout.
 
-You can find a layout_data 3d array there. Try changing some variables and reloading the windowmanager. You will see these changes apply as soon as you switch the layout.
+You can find a 3d array there that is saved into local variable layout_data. Try changing some variables and reloading the window manager. You will see these changes apply as soon as you switch the layout.
+
+You can also play around with some of the layouts here.
+
+# HOW TO CONTINUE
+Now that you have the basic things setup try reading through `man 5 japokwm` or through `man 1 japokwm` for further info for the basic things. After that you can do whatever you want.
 
 # Plugins
 WIP (planned for 0.5) may already work though 
