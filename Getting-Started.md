@@ -25,4 +25,4 @@ You can also play around with some of the layouts here.
 Now that you have the basic things setup try reading through `man 5 japokwm` or through `man 1 japokwm` for further info for the basic things. After that you can do whatever you want.
 
 # Plugins
-WIP (planned for 0.5) may already work though 
+WIP (planned for 0.5) may already work though. They are planned to be handled like neovim handles them with github hosted plugins and a plugin that loads the other ones.
