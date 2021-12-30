@@ -21,7 +21,7 @@ You can find a 3d array there that is saved into local variable layout_data. Try
 
 You can also play around with some of the layouts here.
 
-# HOW TO CONTINUE
+# how to continue
 Now that you have the basic things setup try reading through `man 5 japokwm` or through `man 1 japokwm` for further info for the basic things. After that you can do whatever you want.
 
 # Plugins
