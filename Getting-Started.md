@@ -50,7 +50,12 @@ opt.default_layout = layouts[1]
 I encourage you to take a look into the other layouts and how they where implemented
 
 # How to continue
-Now that you have the basic things setup try reading through `man 5 japokwm`, `man 1 japokwm` and `man 5 japokwm-cheatsheet` for further info for the basic things. After that you can do whatever you want.
+Next try to read:
+1. `man 1 japokwm` (optional)
+2. `man 5 japokwm`
+3. `man 5 japokwm-cheatsheet`
+
+After that you should be good to go.
 
 # Plugins
 WIP (planned for 0.5) may already work though. They are planned to be handled like neovim does. Plugins will be handled on github repos and we can download them then with a plugin manager.
