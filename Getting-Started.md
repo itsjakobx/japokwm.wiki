@@ -15,14 +15,42 @@ To change the mod key to super you have to change opt.mod=1 to opt.mod=4
 # Creating your first layout
 Copy the contents of /etc/japokwm/layouts to ~/.config/japokwm/layouts you may have to create the directory ~/.config/japokwm/layouts yourself.
 
-Next go to ~/.config/japokwm/layouts/user1/init.lua. This is the user1 layout.
+Next go to ~/.config/japokwm/layouts/user1/init.lua. This is the user1 layout. You may have to create it yourself
+write the following lines into that file:
+```
+local layout_data = {
+    {
+        {0, 0, 1, 1},
+    },
+    {
+        {0.0, 0.0, 0.5, 1.0},
+        {0.5, 0.0, 0.5, 1.0},
+    },
+}
+layout:set(layout_data)
+opt.resize_direction = Direction.right
+```
+Now you have created a layout which can be resized to the right and left by using mod-S-l (probably Alt_L+Shift+l) or mod-S-h.
 
-You can find a 3d array there that is saved into local variable layout_data. Try changing some variables and reloading the window manager. You will see these changes apply as soon as you switch the layout.
+Activating it requires you to open the file ~/.config/japokwm/init.lua (provided you copied them over already) and edit the line:
+```
+local layouts = {"three_columns", "two_pane", "monocle"}
+```
+to 
+```
+local layouts = {"user1", "three_columns", "two_pane", "monocle"}
+```
+and reload the window manager with mod-r. If you press mod-space now you will cycle through those 4 layouts.
 
-You can also play around with some of the layouts here.
+**Note**: if you press mod-r we will go back to the default layout given in this line:
+```
+opt.default_layout = layouts[1]
+```
 
-# how to continue
-Now that you have the basic things setup try reading through `man 5 japokwm` or through `man 1 japokwm` for further info for the basic things. After that you can do whatever you want.
+I encourage you to take a look into the other layouts and how they where implemented
+
+# How to continue
+Now that you have the basic things setup try reading through `man 5 japokwm`, `man 1 japokwm` and `man 5 japokwm-cheatsheet` for further info for the basic things. After that you can do whatever you want.
 
 # Plugins
-WIP (planned for 0.5) may already work though. They are planned to be handled like neovim handles them with github hosted plugins and a plugin that loads the other ones.
+WIP (planned for 0.5) may already work though. They are planned to be handled like neovim does. Plugins will be handled on github repos and we can download them then with a plugin manager.
