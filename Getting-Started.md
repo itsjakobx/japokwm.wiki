@@ -15,8 +15,9 @@ To change the mod key to super you have to change opt.mod=1 to opt.mod=4
 # Creating your first layout
 Copy the contents of /etc/japokwm/layouts to ~/.config/japokwm/layouts you may have to create the directory ~/.config/japokwm/layouts yourself.
 
-Next go to ~/.config/japokwm/layouts/user1/init.lua. This is the user1 layout. You may have to create it yourself
-write the following lines into that file:
+Next go to ~/.config/japokwm/layouts/user1/init.lua. This is the user1 layout. You may have to create the directory and file yourself.
+
+Write the following lines into that file:
 ```
 local layout_data = {
     {
